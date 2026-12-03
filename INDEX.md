@@ -1,9 +1,12 @@
 # Knowledge index
 
-791 notes · rebuilt 2026-12-03
+793 notes · rebuilt 2026-12-03
 Search with `py kb.py find <terms>` — do not read every note.
 
 - [Publishing a workspace as a public repo needs an allowlist for data-heavy folders, a no-reply commit email and a fresh-clone rescan](notes/publishing-a-workspace-as-a-public-repo-needs-an-allowlist-f.md) — github, packaging, public-release, secrets · alltron-systems · high
+- [Production OS runs on the founder's 10-channel goal with daily POST, PRODUCE and BUILD lanes and a script gate before voiceover](notes/production-os-runs-on-the-founder-s-10-channel-goal-with-dai.md) — production-os, channels, workflow, user-preference, scripting · PRO OS · high
+- [HIW production locks look, cast and voice first, then plans picture before recording final VO against an animatic and builds in founder-reviewed batches](notes/hiw-production-locks-look-cast-and-voice-first-then-plans-pi.md) — hiw, production, voiceover, scripting, animation, user-preference · Human Is Weird · high
+- [A talking-head social edit is fastest as an ffmpeg word-timestamp cut plus one Remotion overlay pass with word-synced graphic steps](notes/a-talking-head-social-edit-is-fastest-as-an-ffmpeg-word-time.md) — captions, cutlab, editing, ffmpeg, remotion, talking-head, tiktok · smart-system-guy · high
 - [Stop the screen recorder before any pause, because an unfinished CaptureEngine MP4 has no moov atom and will not play](notes/stop-the-screen-recorder-before-any-pause-because-an-unfinis.md) — capture, screen-recording, ffmpeg, mp4, gotcha · systemlab-web-design-course · high
 - [Overlay-blended film grain vanishes on near-black graphics plates, so dark plates fail freezedetect even with a slow push; give plates their own screen-blend grain](notes/overlay-blended-film-grain-vanishes-on-near-black-graphics-p.md) — remotion, render-qa, freezedetect, grain, motion-design, gotcha · all-tron · high
 - [Grok-generated images published anywhere must carry a visible 'Created with Grok' credit, per the Grok consumer terms and brand guidelines](notes/grok-generated-images-published-anywhere-must-carry-a-visibl.md) — grok, image-generation, licensing, legal, attribution · systemlab-web-design-course · high
@@ -26,7 +29,6 @@ Search with `py kb.py find <terms>` — do not read every note.
 - [In a continuous-world Short each card must land on the first word of its line, or the camera arrives at an empty desk](notes/in-a-continuous-world-short-each-card-must-land-on-the-first.md) — documentary, music, pacing, remotion, shorts, technique · sick-day-ostracon-short · medium
 - [Connected many-car car-history long-form is the biggest format on comparable channels, but a topic-only title fails while a tension title reaches](notes/connected-many-car-car-history-long-form-is-the-biggest-form.md) — all-tron, long-form, youtube, competitors, format, packaging · all-tron · medium
 - [An SVG puppet can be a lit three.js card in Remotion if the texture delayRender is released only after an in-canvas advance()](notes/an-svg-puppet-can-be-a-lit-three-js-card-in-remotion-if-the-.md) — remotion, three.js, hiw, puppets, technique · HIWstudio · high
-- [A talking-head social edit is fastest as an ffmpeg word-timestamp cut plus one Remotion overlay pass with word-synced graphic steps](notes/a-talking-head-social-edit-is-fastest-as-an-ffmpeg-word-time.md) — remotion, talking-head, captions, tiktok, ffmpeg, editing · smart-system-guy · high
 - [A Ricks-Clips-style Short is producible in one session: ElevenLabs timestamps as the clock, Canvas2D characters, three.js inked world](notes/a-ricks-clips-style-short-is-producible-in-one-session-eleve.md) — remotion, three.js, shorts, elevenlabs, style-transfer, technique · idea-lab · medium
 - [Remotion renders leak per-render asset dirs into AppData Local Temp and never clean up, so one 400MB source became 105 copies and 41 GB](notes/remotion-renders-leak-per-render-asset-dirs-into-appdata-loc.md) — remotion, render, disk, temp, windows, cleanup, gotcha · remotion-hub · high
 - [Never measure folder size with PowerShell EnumerateFiles AllDirectories: it follows pnpm symlinks and inflated .dsh 740x](notes/never-measure-folder-size-with-powershell-enumeratefiles-all.md) — disk, powershell, symlinks, measurement, gotcha, windows · all-tron · high

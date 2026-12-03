@@ -1,0 +1,18 @@
+---
+title: Throughcut Table in-video pop-up is a proposed overlay, not a default step
+tags: ffmpeg, overlay, popup, table, throughcut, workflow
+agent: unknown
+confidence: medium
+created: 2026-11-11
+updated: 2026-11-11
+---
+
+A reusable helper lives at channels/throughcut/tools/table_popup.py (Inter font under assets/branding/fonts and tools/fonts). It composites a lower-left Table invitation pill onto a finished 16:9 master: 0.5s ease-out slide+fade in, one icon pulse, 5s hold, 0.4s fade+slide out, no sound, audio stream-copied. The pill sits above the existing wordmark and clear of the YouTube lower-third (bottom ~12%) and left 4%. A Skynet #1609 review mock is in content/production/jre-1609-elon-skynet/table-popup-mock/; the approved final was not modified. This is pending owner approval of the look; do not add it to an approved final or treat it as a default production step until then. On Windows, avoid ffmpeg drawtext with colons in timestamps or font paths; render labels as PNG overlays instead.
+
+## Update 2026-11-11 (unknown)
+
+A reusable helper lives at channels/throughcut/tools/table_popup.py (v2_draw.py + Inter font under assets/branding/fonts and tools/fonts; official wordmark at assets/branding/watermark-throughcut.png). Default --style v2: the burned long-form wordmark (x=48,y=930, 510x123, 60% opacity) morphs into a bolder near-opaque Table pill (0.12s cover, 0.48s ease-out expand, 5s hold with a blade-bar sweep, 0.50s collapse back). First and last overlay frames are empty so the handoff is the original logo; the opaque plate covers the burned mark while the pill is up. v1 (small slide-in) remains --style v1 / table_popup.py.bak-v1. A Skynet #1609 review mock is in content/production/jre-1609-elon-skynet/table-popup-mock/ (review-v2 and table-popup-mock-v2-720p); the approved final was not modified. Pending owner approval of the look; do not add it to an approved final or treat it as a default step. On Windows, avoid ffmpeg drawtext with colons in timestamps or font paths; render labels as PNG overlays instead.
+
+## Update 2026-11-11 (unknown)
+
+Updated 2026-11-11: the v3 look was approved (t159u) and is now a standard long-form step, documented in docs/production-workflow.md. Default is tools/table_popup.py --style v3, 10s hold (0.84s morph in, 0.80s morph out, 11.63s total). The burned wordmark collapses into the blade, the pill expands, then type reveals only at full width; it reverses back to the exact original wordmark. Font is Instrument Sans (OFL), bundled under tools/fonts and assets/branding/fonts. Height is fixed (160px at 1080p); longer copy widens the box. Three placements: after the cold open (not first 30s), mid-video, and about one minute before the end, fully gone before the end card. Recheck frames every ~1s through each 10s window so a face is not covered for the whole hold (hands/torso ok). Avoid AI stills/graphics and punchlines; shift and record why if needed. Composite from a SHA-verified copy of the approved final, never overwrite in place. Master encode: libx264 CRF 15 or better, preset slow, yuv420p, 1080p30, GOP/B-frames matching the existing final (-g 60 -bf 2 on Skynet #1609), bt709, +faststart, audio stream-copied and SHA-verified. Archive the previous final; do not delete it. First applied to Skynet #1609 at 1:16, 5:08, and 7:59 (closer shifted from 8:04 so the hold is gone before 'somebody dies' at 8:12). Pre-popup master: completed-videos/archive/throughcut-elon-skynet-final-no-popup-20261102.mp4 SHA 2f575e7d012343d15d541fc30f1d722e7ff3855690604d5769160f69ab18e192. On Windows, avoid ffmpeg drawtext with colons in timestamps or font paths; render labels as PNG overlays instead. Nothing is uploaded without an explicit yes.

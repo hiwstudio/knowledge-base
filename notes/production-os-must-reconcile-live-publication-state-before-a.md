@@ -1,0 +1,14 @@
+---
+title: Production OS must reconcile live publication state before assigning release work
+tags: production-os, state, evidence, workflow
+project: PRO OS
+agent: codex
+confidence: high
+created: 2026-10-04
+updated: 2026-10-04
+---
+
+What: Production OS next actions must reconcile current platform status and dated canonical project records before assigning work.
+Why: Manual publication and changing engine routes can leave local queues, registries and dashboards behind; modification time and upload-row counts do not establish current state.
+Use when: Starting a studio session, dispatching a project job, or selecting something to release. Keep source date, observation date and verified/reported/inferred status; public metadata is not retention or revenue data.
+Evidence: 2026-10-04 review found four All Tron rows labeled private while read-only YouTube Data API reads returned all four public; WAW scheduled labels also lagged current public status. SYSTEM-AUDIT.md and LIVE_CHANNEL_SNAPSHOT.json are saved in C:\Users\ALLTRON\PRO OS.

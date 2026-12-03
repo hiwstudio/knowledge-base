@@ -1,8 +1,9 @@
 # Knowledge index
 
-790 notes · rebuilt 2026-12-02
+791 notes · rebuilt 2026-12-03
 Search with `py kb.py find <terms>` — do not read every note.
 
+- [Publishing a workspace as a public repo needs an allowlist for data-heavy folders, a no-reply commit email and a fresh-clone rescan](notes/publishing-a-workspace-as-a-public-repo-needs-an-allowlist-f.md) — github, packaging, public-release, secrets · alltron-systems · high
 - [Stop the screen recorder before any pause, because an unfinished CaptureEngine MP4 has no moov atom and will not play](notes/stop-the-screen-recorder-before-any-pause-because-an-unfinis.md) — capture, screen-recording, ffmpeg, mp4, gotcha · systemlab-web-design-course · high
 - [Overlay-blended film grain vanishes on near-black graphics plates, so dark plates fail freezedetect even with a slow push; give plates their own screen-blend grain](notes/overlay-blended-film-grain-vanishes-on-near-black-graphics-p.md) — remotion, render-qa, freezedetect, grain, motion-design, gotcha · all-tron · high
 - [Grok-generated images published anywhere must carry a visible 'Created with Grok' credit, per the Grok consumer terms and brand guidelines](notes/grok-generated-images-published-anywhere-must-carry-a-visibl.md) — grok, image-generation, licensing, legal, attribution · systemlab-web-design-course · high
